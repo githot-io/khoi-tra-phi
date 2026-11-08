@@ -4,10 +4,13 @@ Danh sách phần mềm mã nguồn mở, miễn phí trên GitHub mà [GitHot](
 
 Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.githot.io.vn), hoặc [mở một issue](../../issues/new) để đề xuất.
 
-## Danh sách (59 hướng dẫn)
+## Danh sách (62 hướng dẫn)
 
 | Phần mềm | Dùng để làm gì | Mã nguồn |
 | --- | --- | --- |
+| [Security Audit Skill (Cloudflare)](https://www.githot.io.vn/repo/cloudflare-security-audit-skill) | Skill của Cloudflare biến trợ lý AI lập trình thành đội kiểm định bảo mật: trinh sát code, chia nhiều agent săn lỗ hổng, giao từng nghi vấn cho agent mới tìm cách bác bỏ, rồi báo cáo lỗi đã xác nhận kèm cách sửa nhỏ nhất. | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| [AutoGPT](https://www.githot.io.vn/repo/significant-gravitas-autogpt) | Đội chuyên gia AI giao việc bằng lời thường: Otto điều phối các chuyên gia viết nội dung, nghiên cứu khách hàng, trợ lý hành chính; kèm trình kéo thả workflow và Marketplace. | [significant-gravitas/autogpt](https://github.com/significant-gravitas/autogpt) |
+| [Superpowers](https://www.githot.io.vn/repo/obra-superpowers) | Bộ skill và quy trình làm phần mềm cho trợ lý lập trình AI: hỏi rõ yêu cầu trước khi code, chia kế hoạch thành task nhỏ, viết kiểm thử trước (TDD), giao subagent làm và rà soát sau mỗi task. | [obra/superpowers](https://github.com/obra/superpowers) |
 | [ACE-Step 1.5](https://www.githot.io.vn/repo/ace-step) | Mô hình AI tạo nhạc miễn phí, mã nguồn mở (MIT), chạy ngay trên máy tính: mô tả bài hát hoặc dán lời là ra cả bài có nhạc cụ và giọng hát. | [ace-step/ace-step-1.5](https://github.com/ace-step/ace-step-1.5) |
 | [Voicebox](https://www.githot.io.vn/repo/voicebox) | Studio giọng nói AI miễn phí, mã nguồn mở (MIT), chạy ngay trên máy: nhân bản giọng từ đoạn thu ngắn, đọc văn bản thành tiếng bằng nhiều mô hình và gõ chữ bằng giọng nói. | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
 | [ZenConverter](https://www.githot.io.vn/repo/zenconverter) | Ứng dụng Android miễn phí, mã nguồn mở (AGPL-3.0) để đổi file ngay trên điện thoại: ghép, nén và đặt mật khẩu PDF, đổi ảnh sang PDF, đổi định dạng ảnh, nén và ghép video, tách âm thanh, đổi phụ đề và phông chữ. | [jasonzhu1207/zenconverter](https://github.com/jasonzhu1207/zenconverter) |
@@ -74,6 +77,9 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 
 | Software | What it is for | Source |
 | --- | --- | --- |
+| [Security Audit Skill (Cloudflare)](https://www.githot.io.vn/en/repo/cloudflare-security-audit-skill) | Cloudflare's skill that turns your AI coding assistant into a security review team: it maps the codebase, hunts vulnerabilities with isolated sub-agents, has a fresh agent try to disprove every candidate, and reports … | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
+| [AutoGPT](https://www.githot.io.vn/en/repo/significant-gravitas-autogpt) | A team of AI experts you brief in plain English: Otto coordinates specialists for content, prospect research and admin work, with a drag-and-drop workflow builder and a marketplace. | [significant-gravitas/autogpt](https://github.com/significant-gravitas/autogpt) |
+| [Superpowers](https://www.githot.io.vn/en/repo/obra-superpowers) | A skills library and development methodology for AI coding assistants: clarify requirements before coding, plan in small tasks, write tests first (TDD), and hand tasks to subagents with a review after each. | [obra/superpowers](https://github.com/obra/superpowers) |
 | [ACE-Step 1.5](https://www.githot.io.vn/en/repo/ace-step) | Free, open-source (MIT) AI music model that runs on your own PC: describe a song or paste lyrics and get a full track with instruments and vocals. | [ace-step/ace-step-1.5](https://github.com/ace-step/ace-step-1.5) |
 | [Voicebox](https://www.githot.io.vn/en/repo/voicebox) | Free, open-source (MIT) AI voice studio that runs on your own computer: clone a voice from a short sample, turn text into speech with several engines and type by voice. | [jamiepine/voicebox](https://github.com/jamiepine/voicebox) |
 | [ZenConverter](https://www.githot.io.vn/en/repo/zenconverter) | Free, open-source (AGPL-3.0) Android app for converting files on your phone: merge, compress and password-protect PDFs, images to PDF, image formats, video compression and merging, audio extraction, subtitles and fonts. | [jasonzhu1207/zenconverter](https://github.com/jasonzhu1207/zenconverter) |

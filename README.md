@@ -4,10 +4,11 @@ Danh sách phần mềm mã nguồn mở, miễn phí trên GitHub mà [GitHot](
 
 Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.githot.io.vn), hoặc [mở một issue](../../issues/new) để đề xuất.
 
-## Danh sách (63 hướng dẫn)
+## Danh sách (64 hướng dẫn)
 
 | Phần mềm | Dùng để làm gì | Mã nguồn |
 | --- | --- | --- |
+| [ag-ui](https://www.githot.io.vn/repo/ag-ui-protocol-ag-ui) | AG-UI là giao thức mở, dựa trên sự kiện, đưa AI agent vào giao diện ứng dụng: chat chạy chữ theo thời gian thực, đồng bộ trạng thái hai chiều, tool chạy trên frontend, giao diện do agent dựng và bước chờ người duyệt. | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | [BLA (Blind LLM Agents)](https://www.githot.io.vn/repo/qybaihe-bla) | Công cụ dòng lệnh và MCP server mã nguồn mở giúp bảo vệ phần mềm của chính bạn trước AI dịch ngược như REA: cài manh mối giả, logic mồi nhử không bao giờ chạy và bẫy vượt giới hạn bộ phân tích, khiến AI đọc sai hoặc b… | [qybaihe/bla](https://github.com/qybaihe/bla) |
 | [Security Audit Skill (Cloudflare)](https://www.githot.io.vn/repo/cloudflare-security-audit-skill) | Skill của Cloudflare biến trợ lý AI lập trình thành đội kiểm định bảo mật: trinh sát code, chia nhiều agent săn lỗ hổng, giao từng nghi vấn cho agent mới tìm cách bác bỏ, rồi báo cáo lỗi đã xác nhận kèm cách sửa nhỏ nhất. | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | [AutoGPT](https://www.githot.io.vn/repo/significant-gravitas-autogpt) | Đội chuyên gia AI giao việc bằng lời thường: Otto điều phối các chuyên gia viết nội dung, nghiên cứu khách hàng, trợ lý hành chính; kèm trình kéo thả workflow và Marketplace. | [significant-gravitas/autogpt](https://github.com/significant-gravitas/autogpt) |
@@ -78,6 +79,7 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 
 | Software | What it is for | Source |
 | --- | --- | --- |
+| [ag-ui](https://www.githot.io.vn/en/repo/ag-ui-protocol-ag-ui) | AG-UI is an open, event-based protocol that brings AI agents into user-facing apps: real-time streaming chat, two-way state sync, frontend tools, agent-built UI and human-in-the-loop approval. | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | [BLA (Blind LLM Agents)](https://www.githot.io.vn/en/repo/qybaihe-bla) | Open-source CLI and MCP server that protects your own software against AI reverse-engineering agents such as REA: it plants decoy clues, never-executed logic and analyzer budget traps so the agent misreads or gives up… | [qybaihe/bla](https://github.com/qybaihe/bla) |
 | [Security Audit Skill (Cloudflare)](https://www.githot.io.vn/en/repo/cloudflare-security-audit-skill) | Cloudflare's skill that turns your AI coding assistant into a security review team: it maps the codebase, hunts vulnerabilities with isolated sub-agents, has a fresh agent try to disprove every candidate, and reports … | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
 | [AutoGPT](https://www.githot.io.vn/en/repo/significant-gravitas-autogpt) | A team of AI experts you brief in plain English: Otto coordinates specialists for content, prospect research and admin work, with a drag-and-drop workflow builder and a marketplace. | [significant-gravitas/autogpt](https://github.com/significant-gravitas/autogpt) |

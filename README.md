@@ -4,10 +4,11 @@ Danh sách phần mềm mã nguồn mở, miễn phí trên GitHub mà [GitHot](
 
 Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.githot.io.vn), hoặc [mở một issue](../../issues/new) để đề xuất.
 
-## Danh sách (64 hướng dẫn)
+## Danh sách (65 hướng dẫn)
 
 | Phần mềm | Dùng để làm gì | Mã nguồn |
 | --- | --- | --- |
+| [Spec Kit](https://www.githot.io.vn/repo/github-spec-kit) | Spec Kit là bộ công cụ mã nguồn mở của GitHub, buộc trợ lý lập trình AI (Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex và hơn 40 công cụ khác) làm theo quy trình: viết đặc tả, lập kế hoạch, chia việc, viết co… | [github/spec-kit](https://github.com/github/spec-kit) |
 | [ag-ui](https://www.githot.io.vn/repo/ag-ui-protocol-ag-ui) | AG-UI là giao thức mở, dựa trên sự kiện, đưa AI agent vào giao diện ứng dụng: chat chạy chữ theo thời gian thực, đồng bộ trạng thái hai chiều, tool chạy trên frontend, giao diện do agent dựng và bước chờ người duyệt. | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | [BLA (Blind LLM Agents)](https://www.githot.io.vn/repo/qybaihe-bla) | Công cụ dòng lệnh và MCP server mã nguồn mở giúp bảo vệ phần mềm của chính bạn trước AI dịch ngược như REA: cài manh mối giả, logic mồi nhử không bao giờ chạy và bẫy vượt giới hạn bộ phân tích, khiến AI đọc sai hoặc b… | [qybaihe/bla](https://github.com/qybaihe/bla) |
 | [Security Audit Skill (Cloudflare)](https://www.githot.io.vn/repo/cloudflare-security-audit-skill) | Skill của Cloudflare biến trợ lý AI lập trình thành đội kiểm định bảo mật: trinh sát code, chia nhiều agent săn lỗ hổng, giao từng nghi vấn cho agent mới tìm cách bác bỏ, rồi báo cáo lỗi đã xác nhận kèm cách sửa nhỏ nhất. | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |
@@ -79,6 +80,7 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 
 | Software | What it is for | Source |
 | --- | --- | --- |
+| [Spec Kit](https://www.githot.io.vn/en/repo/github-spec-kit) | Spec Kit is GitHub's open source toolkit that makes AI coding assistants (Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex and 40+ more) follow a process: write the spec, plan, split into tasks, build, then chec… | [github/spec-kit](https://github.com/github/spec-kit) |
 | [ag-ui](https://www.githot.io.vn/en/repo/ag-ui-protocol-ag-ui) | AG-UI is an open, event-based protocol that brings AI agents into user-facing apps: real-time streaming chat, two-way state sync, frontend tools, agent-built UI and human-in-the-loop approval. | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | [BLA (Blind LLM Agents)](https://www.githot.io.vn/en/repo/qybaihe-bla) | Open-source CLI and MCP server that protects your own software against AI reverse-engineering agents such as REA: it plants decoy clues, never-executed logic and analyzer budget traps so the agent misreads or gives up… | [qybaihe/bla](https://github.com/qybaihe/bla) |
 | [Security Audit Skill (Cloudflare)](https://www.githot.io.vn/en/repo/cloudflare-security-audit-skill) | Cloudflare's skill that turns your AI coding assistant into a security review team: it maps the codebase, hunts vulnerabilities with isolated sub-agents, has a fresh agent try to disprove every candidate, and reports … | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) |

@@ -4,10 +4,12 @@ Danh sách phần mềm mã nguồn mở, miễn phí trên GitHub mà [GitHot](
 
 Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.githot.io.vn), hoặc [mở một issue](../../issues/new) để đề xuất.
 
-## Danh sách (65 hướng dẫn)
+## Danh sách (67 hướng dẫn)
 
 | Phần mềm | Dùng để làm gì | Mã nguồn |
 | --- | --- | --- |
+| [oMLX](https://www.githot.io.vn/repo/jundot-omlx) | Ứng dụng miễn phí, mã nguồn mở (Apache-2.0) biến Mac chip M thành máy chủ AI chạy tại máy, điều khiển ngay trên thanh menu. | [jundot/omlx](https://github.com/jundot/omlx) |
+| [Ponytail](https://www.githot.io.vn/repo/dietrichgebert-ponytail) | Phần bổ sung cho trợ lý viết code như Claude Code và Codex, giúp tìm phần code có sẵn để tái sử dụng, sửa đúng phạm vi và kiểm tra thay đổi. | [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | [Spec Kit](https://www.githot.io.vn/repo/github-spec-kit) | Spec Kit là bộ công cụ mã nguồn mở của GitHub, buộc trợ lý lập trình AI (Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex và hơn 40 công cụ khác) làm theo quy trình: viết đặc tả, lập kế hoạch, chia việc, viết co… | [github/spec-kit](https://github.com/github/spec-kit) |
 | [ag-ui](https://www.githot.io.vn/repo/ag-ui-protocol-ag-ui) | AG-UI là giao thức mở, dựa trên sự kiện, đưa AI agent vào giao diện ứng dụng: chat chạy chữ theo thời gian thực, đồng bộ trạng thái hai chiều, tool chạy trên frontend, giao diện do agent dựng và bước chờ người duyệt. | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | [BLA (Blind LLM Agents)](https://www.githot.io.vn/repo/qybaihe-bla) | Công cụ dòng lệnh và MCP server mã nguồn mở giúp bảo vệ phần mềm của chính bạn trước AI dịch ngược như REA: cài manh mối giả, logic mồi nhử không bao giờ chạy và bẫy vượt giới hạn bộ phân tích, khiến AI đọc sai hoặc b… | [qybaihe/bla](https://github.com/qybaihe/bla) |
@@ -21,7 +23,7 @@ Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.gi
 | [SCSKiller](https://www.githot.io.vn/repo/scskiller) | Công cụ miễn phí, mã nguồn mở cho Windows giúp game bớt giật khựng: biên dịch sẵn shader vào bộ nhớ đệm của driver card đồ họa trước khi bạn chơi. | [blueheisenberg/scskiller](https://github.com/blueheisenberg/scskiller) |
 | [LightCraft](https://www.githot.io.vn/repo/lightcraft) | Phần mềm quản lý và chỉnh ảnh miễn phí, mã nguồn mở (MIT hoặc Apache-2.0), làm theo kiểu Adobe Lightroom cho Windows, macOS và Linux. | [storytold/lightcraft](https://github.com/storytold/lightcraft) |
 | [Plexo](https://www.githot.io.vn/repo/plexo) | Phần mềm quản lý tải xuống miễn phí, mã nguồn mở (MIT) cho Windows, macOS và Linux, tải một file qua nhiều mạng cùng lúc (ví dụ Wi-Fi nhà cộng điện thoại phát mạng qua USB). | [anmolkapil/plexo](https://github.com/anmolkapil/plexo) |
-| [Strata](https://www.githot.io.vn/repo/strata) | Chương trình miễn phí, mã nguồn mở (MIT) giúp chạy mô hình AI cỡ lớn (Qwen3.8-Flash-Next, khoảng 125 tỷ tham số) offline ngay trên PC chơi game có card NVIDIA hoặc AMD từ 12 GB VRAM và RAM từ 32 GB. | [niko1221/strata](https://github.com/niko1221/strata) |
+| [Strata](https://www.githot.io.vn/repo/strata) | Ứng dụng miễn phí, mã nguồn mở (MIT) giúp chạy mô hình AI mạnh ngay trên máy tính của bạn, không cần tài khoản. | [niko1221/strata](https://github.com/niko1221/strata) |
 | [FilmCraft](https://www.githot.io.vn/repo/filmcraft) | Phần mềm dựng video miễn phí, mã nguồn mở (MIT hoặc Apache-2.0), thay thế Premiere Pro cho Windows, macOS và Linux. | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
 | [PhotoCraft](https://www.githot.io.vn/repo/photocraft) | Phần mềm chỉnh ảnh miễn phí, mã nguồn mở (MIT hoặc Apache-2.0), thay thế Photoshop cho Windows, macOS và Linux. | [storytold/photocraft](https://github.com/storytold/photocraft) |
 | [God's Eye View](https://www.githot.io.vn/repo/gods-eye-view) | Quả địa cầu 3D chạy trên trình duyệt, miễn phí, mã nguồn mở (MIT), hiện dữ liệu công khai gần thời gian thực: máy bay, tàu, vệ tinh (kể cả ISS), động đất, cháy, thời tiết. | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |
@@ -80,6 +82,8 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 
 | Software | What it is for | Source |
 | --- | --- | --- |
+| [oMLX](https://www.githot.io.vn/en/repo/jundot-omlx) | Free, open-source (Apache-2.0) app that turns an Apple Silicon Mac into a local AI server, controlled from the menu bar. | [jundot/omlx](https://github.com/jundot/omlx) |
+| [Ponytail](https://www.githot.io.vn/en/repo/dietrichgebert-ponytail) | A plugin for coding agents such as Claude Code and Codex that encourages reusing existing code, making focused edits, and verifying changes. | [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | [Spec Kit](https://www.githot.io.vn/en/repo/github-spec-kit) | Spec Kit is GitHub's open source toolkit that makes AI coding assistants (Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex and 40+ more) follow a process: write the spec, plan, split into tasks, build, then chec… | [github/spec-kit](https://github.com/github/spec-kit) |
 | [ag-ui](https://www.githot.io.vn/en/repo/ag-ui-protocol-ag-ui) | AG-UI is an open, event-based protocol that brings AI agents into user-facing apps: real-time streaming chat, two-way state sync, frontend tools, agent-built UI and human-in-the-loop approval. | [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
 | [BLA (Blind LLM Agents)](https://www.githot.io.vn/en/repo/qybaihe-bla) | Open-source CLI and MCP server that protects your own software against AI reverse-engineering agents such as REA: it plants decoy clues, never-executed logic and analyzer budget traps so the agent misreads or gives up… | [qybaihe/bla](https://github.com/qybaihe/bla) |
@@ -93,7 +97,7 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 | [SCSKiller](https://www.githot.io.vn/en/repo/scskiller) | Free, open-source Windows tool that cuts game stutter by compiling a game's shaders into the graphics driver cache before you play. | [blueheisenberg/scskiller](https://github.com/blueheisenberg/scskiller) |
 | [LightCraft](https://www.githot.io.vn/en/repo/lightcraft) | Free, open-source (MIT or Apache-2.0) Lightroom-style photo manager and RAW editor for Windows, macOS and Linux. | [storytold/lightcraft](https://github.com/storytold/lightcraft) |
 | [Plexo](https://www.githot.io.vn/en/repo/plexo) | Free, open-source (MIT) download manager for Windows, macOS and Linux that downloads one file over several networks at once (for example home Wi-Fi plus a phone over USB). | [anmolkapil/plexo](https://github.com/anmolkapil/plexo) |
-| [Strata](https://www.githot.io.vn/en/repo/strata) | Free, open-source (MIT) program that runs a very large AI model (Qwen3.8-Flash-Next, about 125B parameters) offline on a gaming PC with an NVIDIA or AMD card of 12 GB+ VRAM and 32 GB+ RAM. | [niko1221/strata](https://github.com/niko1221/strata) |
+| [Strata](https://www.githot.io.vn/en/repo/strata) | Free, open-source (MIT) app that runs strong AI models on your own computer, no account needed. | [niko1221/strata](https://github.com/niko1221/strata) |
 | [FilmCraft](https://www.githot.io.vn/en/repo/filmcraft) | Free, open-source (MIT or Apache-2.0) Premiere Pro alternative for Windows, macOS and Linux with a multi-track timeline, transitions, colour grading, audio mixing and H.264 MP4 export. | [storytold/filmcraft](https://github.com/storytold/filmcraft) |
 | [PhotoCraft](https://www.githot.io.vn/en/repo/photocraft) | Free, open-source (MIT or Apache-2.0) Photoshop alternative for Windows, macOS and Linux with layers, masks, adjustment layers, text, brushes and real PSD support. | [storytold/photocraft](https://github.com/storytold/photocraft) |
 | [God's Eye View](https://www.githot.io.vn/en/repo/gods-eye-view) | Free, open-source (MIT) 3D globe that runs in your browser and shows public data almost in real time: aircraft, ships, satellites (including the ISS), earthquakes, fires and weather. | [bilawalsidhu/gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view) |

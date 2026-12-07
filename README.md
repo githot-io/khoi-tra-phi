@@ -4,10 +4,11 @@ Danh sách phần mềm mã nguồn mở, miễn phí trên GitHub mà [GitHot](
 
 Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.githot.io.vn), hoặc [mở một issue](../../issues/new) để đề xuất.
 
-## Danh sách (67 hướng dẫn)
+## Danh sách (68 hướng dẫn)
 
 | Phần mềm | Dùng để làm gì | Mã nguồn |
 | --- | --- | --- |
+| [System Prompts Leaks](https://www.githot.io.vn/repo/asgeirtj-system-prompts-leaks) | Kho tài liệu miễn phí (CC0) gom system prompt, tức lời dặn ẩn mà các hãng gửi cho AI trước câu đầu tiên của bạn, của ChatGPT, Claude, Gemini, Grok, Claude Code, Codex, Cursor, Perplexity và hơn 30 sản phẩm khác. | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) |
 | [oMLX](https://www.githot.io.vn/repo/jundot-omlx) | Ứng dụng miễn phí, mã nguồn mở (Apache-2.0) biến Mac chip M thành máy chủ AI chạy tại máy, điều khiển ngay trên thanh menu. | [jundot/omlx](https://github.com/jundot/omlx) |
 | [Ponytail](https://www.githot.io.vn/repo/dietrichgebert-ponytail) | Phần bổ sung cho trợ lý viết code như Claude Code và Codex, giúp tìm phần code có sẵn để tái sử dụng, sửa đúng phạm vi và kiểm tra thay đổi. | [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | [Spec Kit](https://www.githot.io.vn/repo/github-spec-kit) | Spec Kit là bộ công cụ mã nguồn mở của GitHub, buộc trợ lý lập trình AI (Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex và hơn 40 công cụ khác) làm theo quy trình: viết đặc tả, lập kế hoạch, chia việc, viết co… | [github/spec-kit](https://github.com/github/spec-kit) |
@@ -82,6 +83,7 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 
 | Software | What it is for | Source |
 | --- | --- | --- |
+| [System Prompts Leaks](https://www.githot.io.vn/en/repo/asgeirtj-system-prompts-leaks) | Free (CC0) collection of the system prompts, the hidden instructions vendors give their AI before your first message, for ChatGPT, Claude, Gemini, Grok, Claude Code, Codex, Cursor, Perplexity and 30+ other products. | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) |
 | [oMLX](https://www.githot.io.vn/en/repo/jundot-omlx) | Free, open-source (Apache-2.0) app that turns an Apple Silicon Mac into a local AI server, controlled from the menu bar. | [jundot/omlx](https://github.com/jundot/omlx) |
 | [Ponytail](https://www.githot.io.vn/en/repo/dietrichgebert-ponytail) | A plugin for coding agents such as Claude Code and Codex that encourages reusing existing code, making focused edits, and verifying changes. | [dietrichgebert/ponytail](https://github.com/dietrichgebert/ponytail) |
 | [Spec Kit](https://www.githot.io.vn/en/repo/github-spec-kit) | Spec Kit is GitHub's open source toolkit that makes AI coding assistants (Claude Code, GitHub Copilot, Cursor, Gemini CLI, Codex and 40+ more) follow a process: write the spec, plan, split into tasks, build, then chec… | [github/spec-kit](https://github.com/github/spec-kit) |

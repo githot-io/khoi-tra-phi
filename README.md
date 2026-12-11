@@ -4,10 +4,12 @@ Danh sách phần mềm mã nguồn mở, miễn phí trên GitHub mà [GitHot](
 
 Không thấy phần mềm bạn cần? Tìm trên [githot.io.vn](https://www.githot.io.vn), hoặc [mở một issue](../../issues/new) để đề xuất.
 
-## Danh sách (69 hướng dẫn)
+## Danh sách (71 hướng dẫn)
 
 | Phần mềm | Dùng để làm gì | Mã nguồn |
 | --- | --- | --- |
+| [Context Mode](https://www.githot.io.vn/repo/mksglu-context-mode) | Plugin miễn phí chạy trên máy bạn, giữ kết quả công cụ (file lớn, log, trang web) ngoài cửa sổ ngữ cảnh của trợ lý lập trình AI: việc nặng chạy riêng, kết quả đầy đủ cất trong SQLite trên máy, AI chỉ nhận phần cần. | [mksglu/context-mode](https://github.com/mksglu/context-mode) |
+| [Magnitude](https://www.githot.io.vn/repo/magnitudedev-magnitude) | Ứng dụng miễn phí, mã nguồn mở (Apache-2.0) chạy mô hình AI mở ngay trên máy tính thường: chia mô hình ra card đồ họa, RAM và SSD nên chạy được cả mô hình lớn hơn bộ nhớ card. | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) |
 | [ICM Architect](https://www.githot.io.vn/repo/rindig-icm-architect) | Skill miễn phí (MIT) cho trợ lý AI như Claude, Claude Code, Codex, Cursor: biến một quy trình làm việc thành bộ thư mục đánh số theo phương pháp ICM, mỗi bước có file ghi rõ đọc gì, làm gì, ghi ra đâu và kiểm thế nào,… | [rindig/icm-architect](https://github.com/rindig/icm-architect) |
 | [System Prompts Leaks](https://www.githot.io.vn/repo/asgeirtj-system-prompts-leaks) | Kho tài liệu miễn phí (CC0) gom system prompt, tức lời dặn ẩn mà các hãng gửi cho AI trước câu đầu tiên của bạn, của ChatGPT, Claude, Gemini, Grok, Claude Code, Codex, Cursor, Perplexity và hơn 30 sản phẩm khác. | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) |
 | [oMLX](https://www.githot.io.vn/repo/jundot-omlx) | Ứng dụng miễn phí, mã nguồn mở (Apache-2.0) biến Mac chip M thành máy chủ AI chạy tại máy, điều khiển ngay trên thanh menu. | [jundot/omlx](https://github.com/jundot/omlx) |
@@ -84,6 +86,8 @@ Free, open-source software from GitHub that [GitHot](https://www.githot.io.vn/en
 
 | Software | What it is for | Source |
 | --- | --- | --- |
+| [Context Mode](https://www.githot.io.vn/en/repo/mksglu-context-mode) | Free plugin that runs on your machine and keeps tool output (big files, logs, web pages) out of your AI coding assistant's context window: heavy work runs separately, full output is stored in SQLite locally, the AI ge… | [mksglu/context-mode](https://github.com/mksglu/context-mode) |
+| [Magnitude](https://www.githot.io.vn/en/repo/magnitudedev-magnitude) | Free, open-source (Apache-2.0) app that runs open AI models on everyday computers by spreading them across GPU, RAM and SSD, so models larger than your graphics memory still run. | [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude) |
 | [ICM Architect](https://www.githot.io.vn/en/repo/rindig-icm-architect) | Free (MIT) skill for AI assistants such as Claude, Claude Code, Codex and Cursor: it turns a work process into numbered folders following the ICM method, where each step has a file saying what it reads, does, writes a… | [rindig/icm-architect](https://github.com/rindig/icm-architect) |
 | [System Prompts Leaks](https://www.githot.io.vn/en/repo/asgeirtj-system-prompts-leaks) | Free (CC0) collection of the system prompts, the hidden instructions vendors give their AI before your first message, for ChatGPT, Claude, Gemini, Grok, Claude Code, Codex, Cursor, Perplexity and 30+ other products. | [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) |
 | [oMLX](https://www.githot.io.vn/en/repo/jundot-omlx) | Free, open-source (Apache-2.0) app that turns an Apple Silicon Mac into a local AI server, controlled from the menu bar. | [jundot/omlx](https://github.com/jundot/omlx) |
